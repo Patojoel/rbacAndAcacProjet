@@ -1,0 +1,22 @@
+
+> backend@0.0.1 test
+> jest src/modules/auth
+
+(node:5924) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS src/modules/auth/domain/value-objects/vo.spec.ts
+(node:20548) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS src/modules/auth/application/use-cases/refresh-token/refresh-token.use-case.spec.ts
+(node:19268) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS src/modules/auth/application/use-cases/register/register.use-case.spec.ts
+(node:7624) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS src/modules/auth/application/use-cases/login/login.use-case.spec.ts
+
+Test Suites: 4 passed, 4 total
+Tests:       15 passed, 15 total
+Snapshots:   0 total
+Time:        4.824 s, estimated 5 s
+Ran all test suites matching src/modules/auth.
